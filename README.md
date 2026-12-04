@@ -1,6 +1,9 @@
 # MyelinVision
 
 ## 1. Autorzy
+-- Oskar Dulik s30895
+-- Marcin Węgłowski s30283
+-- Jan Borowski s31890
 
 ## 2. Opis projektu
 
