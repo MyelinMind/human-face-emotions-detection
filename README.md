@@ -1,9 +1,6 @@
-# MyelinVision
+# Human Face Emotions Detection using Transformer
 
 **Tytuł roboczy:** Porównanie architektur Vision Transformer w klasyfikacji emocji na zdjęciach twarzy w skali szarości
-
-> Status: Kamień milowy 01 – wybór tematu i określenie zakresu (PJATK PJN 2026–27, termin: 17.12.2026).
-> Sekcje oznaczone jako _do uzupełnienia_ zostaną rozwinięte w kolejnych etapach (m.in. etap 02 – dobór metod, metryk i podziału danych).
 
 ## 1. Autorzy
 
@@ -13,7 +10,7 @@
 
 ## 2. Opis projektu
 
-MyelinVision to projekt porównujący architektury typu Vision Transformer (np. ViT, Swin, CvT) w zadaniu rozpoznawania emocji na zdjęciach twarzy.
+Przedstawiamy projekt porównujący architektury typu Vision Transformer (np. ViT, Swin, CvT) w zadaniu rozpoznawania emocji na zdjęciach twarzy.
 
 * **Zastosowanie:** porównanie architektur vision transformer (np. ViT, Swin, CvT) w klasyfikacji emocji.
 * **Wejście:** zdjęcie twarzy (plik `.png`) w skali szarości.
@@ -36,9 +33,9 @@ MyelinVision to projekt porównujący architektury typu Vision Transformer (np. 
 
 **Cel:** wytrenowanie i porównanie kilku architektur typu vision transformer w zadaniu 5-klasowej klasyfikacji emocji twarzy oraz zbudowanie prostego narzędzia konsolowego, które klasyfikuje zdjęcie dostarczone przez użytkownika.
 
-**Motywacja:** _do uzupełnienia_ – np. zainteresowanie architekturami transformerowymi poza tekstem, praktyczne zastosowania rozpoznawania emocji (interakcja człowiek–komputer, analiza reakcji), możliwość rzetelnego porównania modeli w identycznych warunkach (te same dane, preprocessing, pipeline).
+**Motywacja:** _do uzupełnienia_ – np. zainteresowanie architekturami transformerowymi poza tekstem, praktyczne zastosowania rozpoznawania emocji, możliwość rzetelnego porównania modeli w identycznych warunkach (te same dane, preprocessing, pipeline).
 
-> Uwaga do uzasadnienia: kamień milowy dotyczy kursu Przetwarzania Języka Naturalnego, a zadanie jest wizyjne. W uzasadnieniu warto wskazać związek z NLP, np. wspólna architektura transformera i mechanizm uwagi.
+> Traktujemy zadanie wizyjne, jako problem przekonwertowany na zadanie NLP - transformery początkowo służyły do właśnie takich zadań.
 
 ## 4. Zbiór danych
 
@@ -46,8 +43,6 @@ MyelinVision to projekt porównujący architektury typu Vision Transformer (np. 
 
 Zbiór **Human Face Emotions** z Kaggle:
 <https://www.kaggle.com/datasets/samithsachidanandan/human-face-emotions>
-
-Dostęp otwarty dla wszystkich zalogowanych użytkowników Kaggle. Dane zostały już pobrane, więc nie ma ryzyka związanego z dostępem.
 
 **Plan awaryjny:** lokalna kopia zbioru przechowywana przez zespół (w razie niedostępności Kaggle) oraz ewentualnie zastępczy, publiczny zbiór emocji twarzy (np. FER-2013, ograniczony do tych samych pięciu klas).
 
@@ -86,9 +81,9 @@ _Do uzupełnienia_ – planowane: Python oraz biblioteka do uczenia głębokiego
 _Do uzupełnienia_ – przykładowy szkielet:
 
 ```
-MyelinVision/
-├── data/            # dane (nie wersjonowane)
-├── src/             # modele, pipeline treningowy, ewaluacja
+human-face-emotions-detection/
+├── data/            # dane
+├── src/             # modele, pipeline treningowy, ewaluacja, user cli test
 ├── results/         # automatycznie generowane raporty .md z historią treningu
 ├── README.md
 └── requirements.txt
